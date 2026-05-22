@@ -1,0 +1,351 @@
+{
+  "heading": "G6_Multiplication & Division Of Two Mixed Fractions, Bodmas With Fractions",
+  "topics": [
+    {
+      "heading": "Multiplication & Division Of Two Mixed Fractions, Bodmas With Fractions",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Multiply the following numbers.",
+      "<br>",
+      {"fraction": {"whole": "", "numerator": "4", "denominator": "7"}},
+      " × 3"
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "12", "denominator": "7"}},
+      {"fraction": {"whole": "", "numerator": "7", "denominator": "12"}},
+      {"fraction": {"whole": "", "numerator": "4", "denominator": "21"}},
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "7"}}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Multiply the following numbers.",
+      "<br>",
+      "5 × ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "4"}}
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "15", "denominator": "3"}},
+      {"fraction": {"whole": "", "numerator": "20", "denominator": "3"}},
+      {"fraction": {"whole": "", "numerator": "15", "denominator": "4"}},
+      {"fraction": {"whole": "", "numerator": "8", "denominator": "3"}}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Find the result of the following division.",
+      "<br>",
+      {"fraction": {"whole": "", "numerator": "7", "denominator": "8"}},
+      " ÷ 2"
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "7", "denominator": "16"}},
+      {"fraction": {"whole": "", "numerator": "14", "denominator": "8"}},
+      {"fraction": {"whole": "", "numerator": "7", "denominator": "4"}},
+      {"fraction": {"whole": "", "numerator": "8", "denominator": "7"}}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Find the result of the following division.",
+      "<br>",
+      "6 ÷ ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "4"}}
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "18", "denominator": "4"}},
+      {"text": "8"},
+      {"fraction": {"whole": "", "numerator": "9", "denominator": "2"}},
+      {"fraction": {"whole": "", "numerator": "12", "denominator": "3"}}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Multiply the following numbers.",
+      "<br>",
+      {"fraction": {"whole": "3", "numerator": "1", "denominator": "5"}},
+      " × 4"
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "4", "denominator": "5"}},
+      {"fraction": {"whole": "12", "numerator": "1", "denominator": "5"}},
+      {"fraction": {"whole": "3", "numerator": "4", "denominator": "5"}},
+      {"fraction": {"whole": "12", "numerator": "4", "denominator": "5"}}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Find the result of the following division.",
+      "<br>",
+      "5 ÷ ",
+      {"fraction": {"whole": "2", "numerator": "1", "denominator": "2"}}
+    ],
+    "options": [
+      {"fraction": {"whole": "", "numerator": "10", "denominator": "2"}},
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "5"}},
+      {"text": "2"},
+      {"fraction": {"whole": "", "numerator": "5", "denominator": "2"}}
+    ],
+    "answer": 2
+  },
+ 
+  {
+    "questionNo": 7,
+    "question": [
+      "Complete the following multiplication.",
+      "<br>",
+      {"fraction": {"whole": "3", "numerator": "1", "denominator": "2"}},
+      " × ",
+      {"fraction": {"whole": "1", "numerator": "2", "denominator": "3"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " × ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", ""],
+    "answer": ["7", "2", "5", "3", "35", "6"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Complete the following division.",
+      "<br>",
+      {"fraction": {"whole": "2", "numerator": "3", "denominator": "4"}},
+      " ÷ ",
+      {"fraction": {"whole": "1", "numerator": "1", "denominator": "2"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " ÷ ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " × ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      "<br> = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "______", "denominator": "______"}},
+      " = ",
+      {"fraction": {"whole": "______", "numerator": "______", "denominator": "______"}}
+    ],
+    "input": ["", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+    "answer": ["11", "4", "3", "2", "11", "4", "2", "3", "22", "12", "11", "6", "1", "5", "6"]
+  }
+,
+  
+  {
+    "questionNo": 9,
+    "question": [
+      "Complete the multiplication number sentence.",
+      "<br>",
+      {"fraction": {"whole": "", "numerator": "12", "denominator": "4"}},
+      " = 12 × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "______"}}
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Complete the multiplication number sentence.",
+      "<br>",
+      {"fraction": {"whole": "", "numerator": "7", "denominator": "10"}},
+      " = ______ × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "10"}}
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the multiplication number sentence.",
+      "<br>",
+      "3 × ",
+      {"fraction": {"whole": "", "numerator": "4", "denominator": "7"}},
+      " = 12 × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "______"}}
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Complete the multiplication number sentence.",
+      "<br>",
+      "6 × ",
+      {"fraction": {"whole": "", "numerator": "5", "denominator": "9"}},
+      " = ______ × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "9"}}
+    ],
+    "input": [""],
+    "answer": ["30"]
+  }
+,
+  {
+    "questionNo": 13,
+    "question": [
+      "Emma and Noah are simplifying the following expression involving fractions.",
+     
+      "<br>Who is correct?"
+    ],
+    "options": [
+      {"text": "Emma"},
+      {"text": "Noah"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Ava and Ethan are simplifying the following expression involving fractions.",
+      
+      "<br>Who is correct?"
+    ],
+    "options": [
+      {"text": "Ava"},
+      {"text": "Ethan"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Ethan and Ava are simplifying the following expression involving fractions.",
+      
+      "<br>Who is correct?"
+    ],
+    "options": [
+      {"text": "Ethan"},
+      {"text": "Ava"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Noah and Sophia are simplifying the following expression involving fractions.",
+    
+      "<br>Who is correct?"
+    ],
+    "options": [
+      {"text": "Noah"},
+      {"text": "Sophia"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Noah says:",
+      "<br>(",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "3"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "3"}},
+      ") × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "2"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "2"}},
+      "<br>Is Noah correct?"
+    ],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Emma says:",
+      "<br>(",
+      {"fraction": {"whole": "", "numerator": "5", "denominator": "6"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "6"}},
+      ") × ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "2"}},
+      " = ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "3"}},
+      "<br>Is Emma correct?"
+    ],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Simplify the following.",
+      "<br>",
+      "(",
+      {"fraction": {"whole": "1", "numerator": "3", "denominator": "4"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "4"}},
+      ") ÷ [",
+      {"fraction": {"whole": "", "numerator": "2", "denominator": "5"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "5"}},
+      "]"
+    ],
+    "options": [
+      {"text": "2"},
+      {"text": "4"},
+      {"text": "3"},
+      {"text": "5"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Simplify the following.",
+      "<br>",
+      "(",
+      {"fraction": {"whole": "3", "numerator": "1", "denominator": "2"}},
+      " − ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "2"}},
+      ") ÷ [",
+      {"fraction": {"whole": "", "numerator": "3", "denominator": "4"}},
+      " + ",
+      {"fraction": {"whole": "", "numerator": "1", "denominator": "4"}},
+      "]"
+    ],
+    "options": [
+      {"text": "1"},
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"}
+    ],
+    "answer": 2
+  }
+
+
+]
+
+    }
+  ]
+}
